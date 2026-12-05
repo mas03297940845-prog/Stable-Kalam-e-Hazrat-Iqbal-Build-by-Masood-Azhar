@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "courses": [
+    {
+      "id": "course_khudi",
+      "titleUrdu": "فلسفۂ خودی (سفرِ تعمیرِ ذات)",
+      "titleEnglish": "Philosophy of Khudi (Self-Awakening)",
+      "subtitleUrdu": "خودی، عملِ پیہم اور روحانی وقار کے چار اساسی اسباق",
+      "subtitleEnglish": "Four foundational lessons on selfhood, purposeful striving, and spiritual dignity",
+      "durationUrdu": "۴ اسباق • ۲۰ منٹ",
+      "durationEnglish": "4 Lessons • 20 min",
+      "lessons": [
+        {
+          "id": "khudi_l1",
+          "order": 1,
+          "titleUrdu": "خودی کا بنیادی تصور اور اصلِ نظامِ عالم",
+          "titleEnglish": "The Origin of Life in Khudi",
+          "summaryUrdu": "کائنات کی بقا و تسلسل کا راز خودی کی استواری میں پنہاں ہے — اسرارِ خودی کے تمہیدی حصے سے مطالعہ۔",
+          "summaryEnglish": "Study from the opening of Asrar-e-Khudi on how the preservation and continuity of existence rest upon the awakening of the Self.",
+          "poemId": "persian_asrar_khodi_003",
+          "reflectionUrdu": "آپ کے نزدیک اپنی ذات کی پہچان اور محض غرور میں کیا بنیادی فرق ہے؟",
+          "reflectionEnglish": "What distinguishes genuine self-realization (Khudi) from shallow pride or egoism?"
+        },
+        {
+          "id": "khudi_l2",
+          "order": 2,
+          "titleUrdu": "خودی کی استحکام پذیری از عشق و مقصد",
+          "titleEnglish": "Strengthening Selfhood Through Purpose & Love",
+          "summaryUrdu": "نئے مقاصد کی تخلیق اور عشقِ حقیقی خودی کو زندگی عطا کرتے ہیں اور سوال سے خودی کمزور پڑتی ہے۔",
+          "summaryEnglish": "Noble longing and spiritual love nourish the Self, while passive dependence diminishes inner strength.",
+          "poemId": "persian_asrar_khodi_004",
+          "reflectionUrdu": "کون سا بلند مقصد انسان کو بے عملی اور مایوسی سے نکال سکتا ہے؟",
+          "reflectionEnglish": "What higher purpose lifts a person out of inertia and despair?"
+        },
+        {
+          "id": "khudi_l3",
+          "order": 3,
+          "titleUrdu": "تربیتِ خودی کے تین مراحل",
+          "titleEnglish": "Three Stages of Self-Cultivation",
+          "summaryUrdu": "اطاعت، ضبطِ نفس اور نیابتِ الٰہی — انسانی کردار کے ارتقا کی تین منزلیں۔",
+          "summaryEnglish": "Obedience, self-control, and divine vicegerency — the three stages in the discipline of human character.",
+          "poemId": "persian_asrar_khodi_011",
+          "reflectionUrdu": "روزمرہ زندگی میں ضبطِ نفس کس طرح روحانی آزادی کا ذریعہ بنتا ہے؟",
+          "reflectionEnglish": "How does daily self-discipline become the gateway to true inner freedom?"
+        },
+        {
+          "id": "khudi_l4",
+          "order": 4,
+          "titleUrdu": "خودی ہو علم سے محکم تو غیرتِ جبریل",
+          "titleEnglish": "Khudi Anchored in Knowledge",
+          "summaryUrdu": "بالِ جبریل کی غزل میں علم و خودی کے حسین امتزاج کا اردو مطالعہ۔",
+          "summaryEnglish": "An Urdu study from Bal-e-Jibril on the union of illuminated knowledge and awakened selfhood.",
+          "poemId": "urdu_002_058",
+          "reflectionUrdu": "بے عمل علم اور خودی سے جڑے ہوئے علم میں کیا فرق نظر آتا ہے؟",
+          "reflectionEnglish": "How does knowledge rooted in moral action differ from sterile intellectualism?"
+        }
+      ]
+    },
+    {
+      "id": "course_ishq_aql",
+      "titleUrdu": "عشق و عقل کا فکری مکالمہ",
+      "titleEnglish": "Love (Ishq) & Analytical Reason (Aql)",
+      "subtitleUrdu": "قلبِ سلیم، یقین اور خرد کی حدود کا جائزہ",
+      "subtitleEnglish": "Examining the awakened heart, conviction, and the limits of purely calculative reason",
+      "durationUrdu": "۳ اسباق • ۱۵ منٹ",
+      "durationEnglish": "3 Lessons • 15 min",
+      "lessons": [
+        {
+          "id": "ishq_l1",
+          "order": 1,
+          "titleUrdu": "سوزِ دروں اور عشق کی بصیرت",
+          "titleEnglish": "Inner Flame and Poetic Insight",
+          "summaryUrdu": "پیامِ مشرق سے عشق کی حرارت اور باطنی روشنی کا مطالعہ۔",
+          "summaryEnglish": "Exploring the inner warmth of Ishq and spiritual insight in Payam-e-Mashriq.",
+          "poemId": "persian_payam_mashregh_003",
+          "reflectionUrdu": "محض ظاہری حساب کتاب کے برعکس دلی یقین فیصلہ سازی میں کیا کردار ادا کرتا ہے؟",
+          "reflectionEnglish": "How does heartfelt conviction complement and elevate cold calculation in life's choices?"
+        },
+        {
+          "id": "ishq_l2",
+          "order": 2,
+          "titleUrdu": "مسجدِ قرطبہ میں عشق و فن کا دوام",
+          "titleEnglish": "Permanence of Love in the Mosque of Cordoba",
+          "summaryUrdu": "وقت کے سیلاب کے سامنے وہی تخلیق باقی رہتی ہے جس کی بنیاد عشقِ صادق پر ہو۔",
+          "summaryEnglish": "Against the river of time, only works forged by sincere love and faith endure.",
+          "poemId": "urdu_002_120",
+          "reflectionUrdu": "مسجدِ قرطبہ کے مطابق تہذیبی عمارتوں کا اصل حسن پتھر میں ہے یا نیت و ایمان میں؟",
+          "reflectionEnglish": "According to Masjid-e-Qartaba, does enduring beauty reside in carved stone or in the builder's sincerity?"
+        },
+        {
+          "id": "ishq_l3",
+          "order": 3,
+          "titleUrdu": "جبریل و ابلیس کا مکالمہ",
+          "titleEnglish": "Dialogue of Gabriel and Iblis",
+          "summaryUrdu": "انسان کے سوز و جستجو اور کائناتی کشمکش پر بالِ جبریل کی شاہکار نظم۔",
+          "summaryEnglish": "Bal-e-Jibril's dramatic dialogue reflecting human striving, longing, and cosmic struggle.",
+          "poemId": "urdu_002_142",
+          "reflectionUrdu": "انسان کی آزمائش اور حرکتِ حیات اس مکالمے میں کیسے نمایاں ہوتی ہے؟",
+          "reflectionEnglish": "How does human moral struggle and creative restlessness appear in this dialogue?"
+        }
+      ]
+    },
+    {
+      "id": "course_ummah",
+      "titleUrdu": "تاریخ و بیداریِ ملتِ اسلامیہ",
+      "titleEnglish": "History & Awakening of the Ummah",
+      "subtitleUrdu": "زوال کے اسباب اور تجدیدِ عہد کا سفر",
+      "subtitleEnglish": "Diagnosing decline and charting a journey of renewal and self-accountability",
+      "durationUrdu": "۴ اسباق • ۲۵ منٹ",
+      "durationEnglish": "4 Lessons • 25 min",
+      "lessons": [
+        {
+          "id": "ummah_l1",
+          "order": 1,
+          "titleUrdu": "شکوہ (دردِ ملت کا بیان)",
+          "titleEnglish": "Shikwa (The Lament)",
+          "summaryUrdu": "ماضی کی عظمت اور حال کی محرومی پر ایک تڑپتا ہوا تاریخی خطاب۔",
+          "summaryEnglish": "A poignant historical address contrasting past devotion with contemporary loss.",
+          "poemId": "urdu_001_106",
+          "reflectionUrdu": "نظم کے آغاز میں ماضی کی کن قربانیوں کا تذکرہ کیا گیا ہے؟",
+          "reflectionEnglish": "Which sacrifices of earlier generations are recalled at the opening of Shikwa?"
+        },
+        {
+          "id": "ummah_l2",
+          "order": 2,
+          "titleUrdu": "جوابِ شکوہ (خود احتسابی کا آئینہ)",
+          "titleEnglish": "Jawab-e-Shikwa (The Mirror Within)",
+          "summaryUrdu": "تبدیلی کا آغاز شکوہ کرنے سے نہیں بلکہ کردار، اتحاد اور یقین کی تجدید سے ہوتا ہے۔",
+          "summaryEnglish": "Renewal begins not with complaint, but with moral responsibility, unity, and living faith.",
+          "poemId": "urdu_001_121",
+          "reflectionUrdu": "جوابِ شکوہ میں پیش کردہ خود احتسابی آج کے معاشروں پر کیسے صادق آتی ہے؟",
+          "reflectionEnglish": "How does the call to inner accountability in Jawab-e-Shikwa speak to modern communities?"
+        },
+        {
+          "id": "ummah_l3",
+          "order": 3,
+          "titleUrdu": "طلوعِ اسلام (نئے دور کا پیغام)",
+          "titleEnglish": "Tulu-e-Islam (Dawn of Awakening)",
+          "summaryUrdu": "ناامیدی کے اندھیروں میں حوصلے، سچائی اور تازہ فکری طلوع کی نوید۔",
+          "summaryEnglish": "A message of courage, truthfulness, and intellectual dawn amidst despair.",
+          "poemId": "urdu_001_163",
+          "reflectionUrdu": "طلوعِ اسلام کا سب سے حوصلہ افزا شعر آپ کی نظر میں کون سا ہے؟",
+          "reflectionEnglish": "Which couplet in Tulu-e-Islam inspires the greatest resilience for you?"
+        },
+        {
+          "id": "ummah_l4",
+          "order": 4,
+          "titleUrdu": "ساقی نامہ (روحِ عصر کی تجدید)",
+          "titleEnglish": "Saqi Nama (Renewal of the Age)",
+          "summaryUrdu": "فطرت کی بیداری، قوموں کے عروج و زوال اور باطنی انقلاب کی طویل نظم۔",
+          "summaryEnglish": "A sweeping poem on nature's renewal, the rise and fall of nations, and inner transformation.",
+          "poemId": "urdu_002_137",
+          "reflectionUrdu": "زمانے کے تغیر میں انسان کا اپنا کردار کیا ہونا چاہیے؟",
+          "reflectionEnglish": "What role must a conscious individual play amid historical upheaval?"
+        }
+      ]
+    },
+    {
+      "id": "course_youth",
+      "titleUrdu": "اقبال اور نوجوانانِ ملت",
+      "titleEnglish": "Iqbal's Vision for Youth",
+      "subtitleUrdu": "شاہین صفتی، استغنا، تعلیم اور تعمیرِ مستقبل",
+      "subtitleEnglish": "Shaheen-like aspiration, dignity, purposeful education, and building the future",
+      "durationUrdu": "۳ اسباق • ۱۵ منٹ",
+      "durationEnglish": "3 Lessons • 15 min",
+      "lessons": [
+        {
+          "id": "youth_l1",
+          "order": 1,
+          "titleUrdu": "خودی کی تربیت (ضربِ کلیم)",
+          "titleEnglish": "Cultivating the Youthful Self",
+          "summaryUrdu": "تعلیم و تربیت کے اصل مقصد اور نوجوانوں کے قلب و نظر کی بیداری پر مختصر قطعات۔",
+          "summaryEnglish": "Concise verses from Zarb-e-Kalim on the true aim of education and awakening young minds.",
+          "poemId": "urdu_003_078",
+          "reflectionUrdu": "موجودہ تعلیمی نظام میں کردار سازی کی کیا اہمیت ہے؟",
+          "reflectionEnglish": "Why is character formation central to meaningful education today?"
+        },
+        {
+          "id": "youth_l2",
+          "order": 2,
+          "titleUrdu": "بڈھے بلوچ کی نصیحت بیٹے کو",
+          "titleEnglish": "Advice of the Old Baloch to His Son",
+          "summaryUrdu": "ارمغانِ حجاز سے خودداری، شجاعت اور حریتِ فکر کی عملی نصیحت۔",
+          "summaryEnglish": "Practical counsel from Armaghan-e-Hijaz on self-respect, courage, and independence of spirit.",
+          "poemId": "urdu_004_002",
+          "reflectionUrdu": "اس نظم میں سب سے قیمتی عملی نصیحت کون سی ہے؟",
+          "reflectionEnglish": "Which piece of counsel in this poem stands out most practically for youth?"
+        },
+        {
+          "id": "youth_l3",
+          "order": 3,
+          "titleUrdu": "لا پھر اک بار وہی بادہ و جام اے ساقی",
+          "titleEnglish": "Reignite the Noble Aspiration",
+          "summaryUrdu": "نوجوان کے اندر جواں مردی اور بلند ہمتی کی دعا و للکار۔",
+          "summaryEnglish": "An invocation calling forth noble resolve, chivalry, and elevated ambition.",
+          "poemId": "urdu_002_008",
+          "reflectionUrdu": "آپ اپنے روزمرہ مقاصد میں بلند ہمتی کیسے برقرار رکھتے ہیں؟",
+          "reflectionEnglish": "How do you sustain high aspiration in everyday work and study?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+poem_id,couplet_index,language,mafhoom,tashreeh,background,word_notes_json,quranic_refs_json,historical_refs_json,concept_ids,source_id,author_label,review_status
+urdu_001_001,-1,URDU,"","","","","[]","[]","[]",editorial_kalam_scaffold,"Masood Azhar / Editorial Team",needs_review

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_widget_daily_sher"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/widget_refresh_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#2634D399"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="5dp"
+            android:text="تازہ شعر ↻"
+            android:textColor="#A7F3D0"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:text="کلامِ حضرت اقبالؒ"
+            android:textColor="#34D399"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/widget_sher_text"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="10dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        android:maxLines="6"
+        android:text="تو شاہیں ہے، پرواز ہے کام تیرا\nترے سامنے آسماں اور بھی ہیں"
+        android:textColor="#F3F5F7"
+        android:textSize="19sp" />
+
+    <TextView
+        android:id="@+id/widget_sher_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="2"
+        android:text="پڑھنے کے لیے ٹیپ کریں • ۱۰۰٪ آف لائن"
+        android:textColor="#A7F3D0"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/widget_sher_source"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:text="بالِ جبریل • علامہ محمد اقبال"
+        android:textColor="#CBD5E1"
+        android:textSize="12sp" />
+</LinearLayout>

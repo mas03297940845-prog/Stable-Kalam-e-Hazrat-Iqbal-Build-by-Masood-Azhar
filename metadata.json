@@ -1,0 +1,6 @@
+{
+  "name": "کلامِ حضرت اقبالؒ",
+  "description": "Kalam-e-Hazrat Iqbal — 100% offline Kulliyat of Allama Muhammad Iqbal (Urdu & Persian) with FTS search, Persian-to-Urdu & English translations, Lughat dictionary, Sharh, Biography, and personal verse bookmarks. Zero ads, zero trackers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

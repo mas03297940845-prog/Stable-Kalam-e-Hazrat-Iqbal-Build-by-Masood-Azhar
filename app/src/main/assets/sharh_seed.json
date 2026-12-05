@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "quranRefs": [],
+  "entries": [
+    {
+      "id": "urdu_001_001_overview_editorial",
+      "poemId": "urdu_001_001",
+      "coupletIndex": -1,
+      "language": "URDU",
+      "mafhoom": "بانگِ درا کی اولین نظم 'ہمالہ' میں سلسلۂ کوہِ ہمالیہ سے تخاطب کے ذریعے سرزمینِ ہند کی عظمت اور قدرتی سطوت کا بیان ہے۔",
+      "tashreeh": "یہ مسودہ تعارفی خلاصہ کلیاتِ اقبالؒ کے مطبوعہ متن اور سوانحی پسِ منظر کی بنیاد پر شامل کیا گیا ہے؛ مفصل علمی شرح کے لیے مستند شروح کا اندراج جاری ہے۔",
+      "background": "اپریل ۱۹۰۱ء میں سر شیخ عبدالقادر کے ادبی رسالے 'مخزن' لاہور کے اولین شمارے میں شائع ہوئی اور 'بانگِ درا' کے آغاز میں شامل کی گئی۔",
+      "words": [
+        {
+          "word": "آسماں",
+          "meaning": "'آسمان' کا غنہ دار شاعرانہ تلفظ؛ بلندی، افلاک، کائناتی وسعتیں",
+          "origin": "فارسی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [
+        {
+          "sectionId": "early_life",
+          "label": "ابتدائی دور اور مخزن لاہور (۱۹۰۱ء)"
+        }
+      ],
+      "conceptIds": [],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_001_001_c1_editorial",
+      "poemId": "urdu_001_001",
+      "coupletIndex": 1,
+      "language": "URDU",
+      "mafhoom": "مطلع میں کوہِ ہمالہ کو ہندوستان کی فصیل قرار دیتے ہوئے اس کی بلندی کی تصویر کھینچی گئی ہے کہ آسمان بھی جھک کر اس کی پیشانی چومتا ہے۔",
+      "tashreeh": "تشریحی نوٹ: تفصیلی علمی شرح مستند شروح شامل ہونے پر فراہم کی جائے گی۔ فی الحال بنیادی لغوی و متنی مفہوم پیش ہے۔",
+      "background": "نظم 'ہمالہ' کا ابتدائی بند (مطبوعہ مخزن ۱۹۰۱ء / بانگِ درا)۔",
+      "words": [
+        {
+          "word": "آسماں",
+          "meaning": "'آسمان' کا غنہ دار شاعرانہ تلفظ؛ بلندی، افلاک، کائناتی وسعتیں",
+          "origin": "فارسی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [],
+      "conceptIds": [],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_001_106_overview_editorial",
+      "poemId": "urdu_001_106",
+      "coupletIndex": -1,
+      "language": "URDU",
+      "mafhoom": "'شکوہ' میں امتِ مسلمہ کے عروج و زوال پر بارگاہِ الٰہی میں والہانہ نیاز مندی اور عرضِ حال کا پیرایہ اختیار کیا گیا ہے۔",
+      "tashreeh": "یہ ابتدائی تعارفی خاکہ ہے۔ انجمن حمایتِ اسلام لاہور کے اجلاس (اپریل ۱۹۱۱ء) میں پڑھی گئی اس نظم کی تفصیلی شرح مستند ماخذ شامل ہونے پر مہیا کی جائے گی۔",
+      "background": "اپریل ۱۹۱۱ء میں انجمن حمایتِ اسلام، اسلامیہ کالج لاہور کے سالانہ جلسے میں پڑھی گئی۔",
+      "words": [
+        {
+          "word": "سود",
+          "meaning": "فائدہ، نفع، حاصل، منافع",
+          "origin": "فارسی"
+        },
+        {
+          "word": "گل",
+          "meaning": "پھول، خصوصاً گلاب؛ خوبصورتی و نزاکت",
+          "origin": "فارسی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [
+        {
+          "sectionId": "lahore_career",
+          "label": "لاہور اور شکوہ (۱۹۱۱ء)"
+        }
+      ],
+      "conceptIds": [
+        "concept_ishq",
+        "concept_bekhudi"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_001_121_overview_editorial",
+      "poemId": "urdu_001_121",
+      "coupletIndex": -1,
+      "language": "URDU",
+      "mafhoom": "'جوابِ شکوہ' میں امت کے زوال کے باطنی اسباب — عمل، یقین اور اتحاد کی کمی — کی طرف متوجہ کرتے ہوئے تجدیدِ عہد کی دعوت دی گئی ہے۔",
+      "tashreeh": "ابتدائی تعارفی خاکہ: موچی دروازہ لاہور کے تاریخی جلسۂ امداد (۱۹۱۳ء) میں سنائی گئی اس نظم کی مستند شروح ماخذ کی فراہمی پر شامل کی جائیں گی۔",
+      "background": "۱۹۱۳ء میں موچی دروازہ، لاہور کے باہر بلغاریہ و بلقان کے متاثرین کی امداد کے لیے منعقدہ جلسے میں پیش کی گئی۔",
+      "words": [
+        {
+          "word": "خاک",
+          "meaning": "مٹی، زمین، عنصرِ ارضی، انسان کی مادی تخلیق",
+          "origin": "فارسی"
+        },
+        {
+          "word": "گردوں",
+          "meaning": "'گردون' کا غنہ دار تلفظ؛ آسمان، فلک",
+          "origin": "فارسی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [
+        {
+          "sectionId": "lahore_career",
+          "label": "موچی دروازہ لاہور (۱۹۱۳ء)"
+        }
+      ],
+      "conceptIds": [
+        "concept_amal_paiham",
+        "concept_mard_e_momin"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_001_163_overview_editorial",
+      "poemId": "urdu_001_163",
+      "coupletIndex": -1,
+      "language": "URDU",
+      "mafhoom": "'طلوعِ اسلام' بانگِ درا کی اختتامی نظموں میں سے ہے جس میں مشرق کی بیداری، ایمان کی حرارت اور نئے دور کی صبحِ امید کا پیغام دیا گیا ہے۔",
+      "tashreeh": "یہ مسودہ تعارفی نوٹ ہے۔ مکمل بند وار شرح مستند ماخذ کی منظوری کے بعد شامل کی جائے گی۔",
+      "background": "۱۹۲۳ء میں لاہور میں تحریر کی گئی اور بانگِ درا کے اختتام پر شامل ہوئی۔",
+      "words": [
+        {
+          "word": "سحر",
+          "meaning": "صبح سویرے کا وقت، تڑکا، طلوعِ فجر سے پہلے کا لمحہ",
+          "origin": "عربی"
+        },
+        {
+          "word": "ستاروں",
+          "meaning": "'ستارہ' کی جمع؛ افلاک کے روشن اجرام، آسمان کی بلندیاں",
+          "origin": "فارسی / اردو"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [],
+      "conceptIds": [
+        "concept_shaheen",
+        "concept_mard_e_momin"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_002_001_overview_editorial",
+      "poemId": "urdu_002_001",
+      "coupletIndex": -1,
+      "language": "URDU",
+      "mafhoom": "'بالِ جبریل' کی اس ابتدائی غزل میں شاعر اپنے ذوقِ تخلیق، سوزِ نوا اور بلندِ تخیل کا اظہار کرتا ہے۔",
+      "tashreeh": "ابتدائی تفہیمی خاکہ: مستند علمی شرح شامل ہونے تک لغوی معانی اور اصل متن سے استفادہ کیجیے۔",
+      "background": "بالِ جبریل کی غزلیاتِ اولین میں شامل۔",
+      "words": [
+        {
+          "word": "شوق",
+          "meaning": "شدید رغبت، اشتیاق، لگن، آرزوئے وصال",
+          "origin": "عربی"
+        },
+        {
+          "word": "ذات",
+          "meaning": "ہستی، نفس، اصل، شخصیت، وجودِ باری",
+          "origin": "عربی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [],
+      "conceptIds": [
+        "concept_khudi",
+        "concept_ishq"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_002_120_overview_editorial",
+      "poemId": "urdu_002_120",
+      "coupletIndex": -1,
+      "language": "URDU",
+      "mafhoom": "'مسجدِ قرطبہ' میں گردشِ لیل و نہار، فنا و بقا، عشق کی ابدیت اور اسلامی فنِ تعمیر کی روح پر غور کیا گیا ہے۔",
+      "tashreeh": "یہ تعارفی خاکہ ہے؛ مفصل علمی شرح مستند شروح کے اندراج کے بعد شامل کی جائے گی۔",
+      "background": "۱۹۳۳ء میں قرطبہ، اسپین کے تاریخی سفر کے دوران تخلیق پائی۔",
+      "words": [
+        {
+          "word": "ذات",
+          "meaning": "ہستی، نفس، اصل، شخصیت، وجودِ باری",
+          "origin": "عربی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [
+        {
+          "sectionId": "spain_and_lectures",
+          "label": "سفرِ اسپین و مسجدِ قرطبہ (۱۹۳۳ء)"
+        }
+      ],
+      "conceptIds": [
+        "concept_ishq",
+        "concept_amal_paiham"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_002_137_overview_editorial",
+      "poemId": "urdu_002_137",
+      "coupletIndex": -1,
+      "language": "URDU",
+      "mafhoom": "'ساقی نامہ' میں موسمِ بہار کے مناظر سے آغاز کر کے زندگی کی حرکت، انقلابِ زمانہ اور بیداریِ خودی کا فلسفہ بیان کیا گیا ہے۔",
+      "tashreeh": "ابتدائی تعارفی نوٹ: مکمل علمی شرح مستند ماخذ کی تکمیل پر دستیاب ہوگی۔",
+      "background": "۱۹۳۱ء میں وادیِ کشمیر (نشاط باغ) کے سفر کے دوران تحریر کی گئی۔",
+      "words": [
+        {
+          "word": "بہار",
+          "meaning": "بسنت کا موسم، رونق، تازگی، خوشحالی و عروج",
+          "origin": "فارسی"
+        },
+        {
+          "word": "لالہ",
+          "meaning": "صحرا یا چمن کا سرخ گلاب نما پھول جس کے قلب میں سیاہ داغ ہوتا ہے",
+          "origin": "فارسی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [],
+      "conceptIds": [
+        "concept_khudi",
+        "concept_amal_paiham"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_003_001_c1_editorial",
+      "poemId": "urdu_003_001",
+      "coupletIndex": 1,
+      "language": "URDU",
+      "mafhoom": "اس شعر میں سوال اٹھایا گیا ہے کہ وہ حقیقی صبحِ انقلاب جو کبھی کل اور کبھی آج معلوم ہوتی ہے، آخر کہاں سے طلوع ہوتی ہے۔",
+      "tashreeh": "ابتدائی مسودہ: اگلے شعر میں اس صبحِ بیداری کا سرچشمہ بندۂ مومن کی اذان قرار دیا گیا ہے۔",
+      "background": "مجموعۂ کلام 'ضربِ کلیم' کا ابتدائی قطعہ بعنوان 'صبح'۔",
+      "words": [
+        {
+          "word": "سحر",
+          "meaning": "صبح سویرے کا وقت، تڑکا، طلوعِ فجر سے پہلے کا لمحہ",
+          "origin": "عربی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [],
+      "conceptIds": [
+        "concept_mard_e_momin"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "urdu_003_001_c2_editorial",
+      "poemId": "urdu_003_001",
+      "coupletIndex": 2,
+      "language": "URDU",
+      "mafhoom": "پچھلے شعر کے سوال کا جواب کہ وہ صبح جو دنیائے وجود میں ہلچل مچا دیتی ہے، بندۂ مومن کے زندہ یقین اور اذان سے پھوٹتی ہے۔",
+      "tashreeh": "ابتدائی مسودہ: مستند علمی شرح شامل ہونے پر تفصیل مزید بہتر کی جائے گی۔",
+      "background": "مجموعۂ کلام 'ضربِ کلیم' کا دوسرا شعر۔",
+      "words": [
+        {
+          "word": "مومن",
+          "meaning": "ایمان لانے والا، اللہ اور رسول ﷺ پر سچا یقین رکھنے والا، امن دینے والا",
+          "origin": "عربی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [],
+      "conceptIds": [
+        "concept_mard_e_momin"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    },
+    {
+      "id": "persian_payam_mashregh_187_c1_editorial",
+      "poemId": "persian_payam_mashregh_187",
+      "coupletIndex": 1,
+      "language": "PERSIAN",
+      "mafhoom": "مکالمۂ ما بین خدا و انسان کے اس پہلے شعر میں تخلیقِ کائنات کے بنیادی عناصر (آب و گل) اور انسان کے تہذیبی و جغرافیائی تقسیمات کا موازنہ ہے۔",
+      "tashreeh": "فارسی متن کے ساتھ اردو ترجمہ موجود ہے۔ مستند فارسی شروح شامل ہونے پر اس بند کی مفصل علمی شرح بھی شامل کی جائے گی۔",
+      "background": "پیامِ مشرق (۱۹۲۳ء)، گوئٹے کے دیوانِ مغرب کے جواب میں تحریر کردہ۔",
+      "words": [
+        {
+          "word": "آب",
+          "meaning": "پانی، چمک دمک، عزت و آبرو",
+          "origin": "فارسی"
+        }
+      ],
+      "quranicRefs": [],
+      "historicalRefs": [],
+      "conceptIds": [
+        "concept_khudi"
+      ],
+      "sourceId": "editorial_kalam_scaffold",
+      "authorLabel": "ابتدائی تفہیمی خاکہ (زیرِ نظرِ محقّق)",
+      "reviewStatus": "needs_review"
+    }
+  ]
+}
