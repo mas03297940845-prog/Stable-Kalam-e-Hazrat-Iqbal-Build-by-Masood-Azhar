@@ -24,6 +24,19 @@ jobs:
       - name: Create .env from example
         run: cp .env.example .env
 
+      - name: Generate temporary debug keystore
+        run: |
+          keytool -genkey -v \
+            -keystore debug.keystore \
+            -storepass android \
+            -alias androiddebugkey \
+            -keypass android \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+          cp debug.keystore app/debug.keystore
+
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
@@ -35,3 +48,4 @@ jobs:
         with:
           name: app-debug
           path: app/build/outputs/apk/debug/app-debug.apk
+          
